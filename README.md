@@ -17,7 +17,7 @@
   <img src="https://img.shields.io/badge/Platform-Web%20%7C%20Desktop-blue?style=flat-square">
   <img src="https://img.shields.io/badge/Python-3.11%2B-orange?style=flat-square">
   <img src="https://img.shields.io/badge/Status-Active-brightgreen?style=flat-square">
-  <img src="https://img.shields.io/badge/Updated-June%202026-informational?style=flat-square">
+  
 </p>
 
 <p align="center">
